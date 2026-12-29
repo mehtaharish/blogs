@@ -172,6 +172,10 @@
 
 <body>
 
+    <div id="under-construction" style="display: none; text-align: center; padding: 80px 20px; font-size: 1.5em; color: #888;">
+        Page is under construction.
+    </div>
+
     <div id="content-en">
         <h1>My Younger Brother's Demise </h1>
 
@@ -464,10 +468,14 @@
             const hindiContent = document.getElementById('content-hi');
             const languageSwitcher = document.querySelector('.language-switcher');
 
+            const underConstruction = document.getElementById('under-construction');
+
             if (display === 'true') {
+                if (underConstruction) underConstruction.style.display = 'none';
                 if (languageSwitcher) languageSwitcher.style.display = 'block';
                 switchLanguage(lang);
             } else {
+                if (underConstruction) underConstruction.style.display = 'block';
                 if (languageSwitcher) languageSwitcher.style.display = 'none';
                 if (englishContent) englishContent.style.display = 'none';
                 if (hindiContent) hindiContent.style.display = 'none';
