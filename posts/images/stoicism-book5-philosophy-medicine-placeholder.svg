@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="title description">
+<title id="title">Philosophy as Comfort - image placeholder</title><desc id="description">Books and a soothing remedy in a Roman study. Replace this SVG with the generated JPG.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f8f3eb"/><stop offset="1" stop-color="#e7ddd0"/></linearGradient></defs>
+<rect width="1200" height="650" rx="18" fill="url(#bg)"/><rect x="34" y="34" width="1132" height="582" rx="14" fill="none" stroke="#ad9883" stroke-width="2" stroke-dasharray="14 12"/>
+<circle cx="600" cy="228" r="67" fill="#d0b89b"/><path d="M553 233l32-34 34 31 16-18 25 36" stroke="#715e4d" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="600" y="350" font-family="Georgia,serif" font-size="41" fill="#453e36" text-anchor="middle">Philosophy as Comfort</text>
+<text x="600" y="405" font-family="Arial,sans-serif" font-size="24" fill="#655c54" text-anchor="middle">Book V — illustration placeholder</text>
+<text x="600" y="462" font-family="monospace" font-size="19" fill="#796c5e" text-anchor="middle">stoicism-book5-philosophy-medicine.jpg</text>
+</svg>
